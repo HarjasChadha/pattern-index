@@ -18599,6 +18599,18 @@
       "debt_price": 1430.91,
       "gold_ma": 116.4944,
       "triggers": 0
+    },
+    {
+      "date": "2026-12-02",
+      "pe": 28.5,
+      "pe_pct": 39.37,
+      "index_price": 22692.45,
+      "price_ma": 22443.49,
+      "iicp_price": 23.53,
+      "gold_price": 102.08,
+      "debt_price": 1432.6,
+      "gold_ma": 116.0378,
+      "triggers": 0
     }
   ],
   "live_rows": [
@@ -23100,6 +23112,31 @@
       "benchmark_value": 113072.52,
       "benchmark_dd": -2.7094,
       "portfolio_dd": -2.7577,
+      "is_live": true
+    },
+    {
+      "date": "2026-12-02",
+      "pe": 28.5,
+      "pe_pct": 39.37,
+      "index_price": 22692.45,
+      "price_ma": 22443.49,
+      "iicp_price": 23.53,
+      "gold_price": 102.08,
+      "debt_price": 1432.6,
+      "gold_ma": 116.0378,
+      "asset": "EQUITY",
+      "triggers": 0,
+      "t_pe_floor": false,
+      "t_pe_ceiling": false,
+      "t_dd": false,
+      "t_ma": false,
+      "signal": "STAY EQUITY",
+      "settlement_state": "NORMAL",
+      "pending_target": null,
+      "portfolio_value": 99312.26,
+      "benchmark_value": 112261.45,
+      "benchmark_dd": -3.4072,
+      "portfolio_dd": -3.4552,
       "is_live": true
     }
   ]
