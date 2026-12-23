@@ -18767,6 +18767,18 @@
       "debt_price": 1428.4301,
       "gold_ma": 110.979,
       "triggers": 2
+    },
+    {
+      "date": "2026-12-23",
+      "pe": 27.9,
+      "pe_pct": 16.54,
+      "index_price": 22502.2,
+      "price_ma": 22726.99,
+      "iicp_price": 23.22,
+      "gold_price": 101.66,
+      "debt_price": 1432.0601,
+      "gold_ma": 110.5906,
+      "triggers": 1
     }
   ],
   "live_rows": [
@@ -23618,6 +23630,31 @@
       "benchmark_value": 110543.89,
       "benchmark_dd": -4.8851,
       "portfolio_dd": -4.9323,
+      "is_live": true
+    },
+    {
+      "date": "2026-12-23",
+      "pe": 27.9,
+      "pe_pct": 16.54,
+      "index_price": 22502.2,
+      "price_ma": 22726.99,
+      "iicp_price": 23.22,
+      "gold_price": 101.66,
+      "debt_price": 1432.0601,
+      "gold_ma": 110.5906,
+      "asset": "CASH",
+      "triggers": 1,
+      "t_pe_floor": false,
+      "t_pe_ceiling": false,
+      "t_dd": false,
+      "t_ma": true,
+      "signal": "SOLD \u2192 CASH (buying DEBT tomorrow)",
+      "settlement_state": "PENDING_BUY",
+      "pending_target": "DEBT",
+      "portfolio_value": 97905.86,
+      "benchmark_value": 110782.44,
+      "benchmark_dd": -4.6798,
+      "portfolio_dd": -4.8224,
       "is_live": true
     }
   ]
