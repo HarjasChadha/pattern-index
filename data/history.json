@@ -18839,6 +18839,18 @@
       "debt_price": 1433.8101,
       "gold_ma": 108.6762,
       "triggers": 1
+    },
+    {
+      "date": "2027-01-01",
+      "pe": 27.8,
+      "pe_pct": 15.75,
+      "index_price": 22262.35,
+      "price_ma": 22603.72,
+      "iicp_price": 23.11,
+      "gold_price": 101.67,
+      "debt_price": 1440.51,
+      "gold_ma": 108.3132,
+      "triggers": 1
     }
   ],
   "live_rows": [
@@ -23840,6 +23852,31 @@
       "benchmark_value": 109971.37,
       "benchmark_dd": -5.3777,
       "portfolio_dd": -4.6136,
+      "is_live": true
+    },
+    {
+      "date": "2027-01-01",
+      "pe": 27.8,
+      "pe_pct": 15.75,
+      "index_price": 22262.35,
+      "price_ma": 22603.72,
+      "iicp_price": 23.11,
+      "gold_price": 101.67,
+      "debt_price": 1440.51,
+      "gold_ma": 108.3132,
+      "asset": "CASH",
+      "triggers": 1,
+      "t_pe_floor": false,
+      "t_pe_ceiling": false,
+      "t_dd": false,
+      "t_ma": true,
+      "signal": "SOLD \u2192 CASH (buying EQUITY tomorrow)",
+      "settlement_state": "PENDING_BUY",
+      "pending_target": "EQUITY",
+      "portfolio_value": 98480.62,
+      "benchmark_value": 110257.64,
+      "benchmark_dd": -5.1314,
+      "portfolio_dd": -4.2637,
       "is_live": true
     }
   ]
